@@ -35,7 +35,8 @@ public class EmployeeService {
         String k = keyword.toLowerCase();
         return employees.stream()
                 .filter(e -> e.getName().toLowerCase().contains(k)
-                          || e.getDepartment().toLowerCase().contains(k))
+                          || e.getDepartment().toLowerCase().contains(k)
+                          || String.valueOf(e.getId()).equals(k))
                 .toList();
     }
 

@@ -39,7 +39,7 @@
 
     <!-- Search box: sends ?search=word back to the controller -->
     <form class="search" th:action="@{/employees}" method="get">
-        <input type="text" name="search" th:value="${search}" placeholder="Search by name or department...">
+        <input type="text" name="search" th:value="${search}" placeholder="Search by ID, name or department...">
         <button type="submit">Search</button>
         <a class="btn gray" th:href="@{/employees}">Reset</a>
     </form>
